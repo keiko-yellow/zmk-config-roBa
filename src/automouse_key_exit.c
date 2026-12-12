@@ -22,6 +22,7 @@ LOG_MODULE_REGISTER(roba_automouse, CONFIG_ZMK_LOG_LEVEL);
 #define ROBA_T_POSITION 18
 #define ROBA_N_POSITION 19
 #define ROBA_MINUS_POSITION 14
+#define ROBA_TAB_POSITION 37
 #define ROBA_MOUSE_COMBO_TIMEOUT_MS 80
 #define ROBA_MOUSE_COMBO_EXIT_DELAY_MS (ROBA_MOUSE_COMBO_TIMEOUT_MS + 5)
 
@@ -196,7 +197,8 @@ static int roba_position_listener(const zmk_event_t *eh) {
         return ZMK_EV_EVENT_BUBBLE;
     }
 
-    if (mouse_layer_active && ev->position == ROBA_MINUS_POSITION) {
+    if (mouse_layer_active && (ev->position == ROBA_MINUS_POSITION ||
+                               ev->position == ROBA_TAB_POSITION)) {
         return ZMK_EV_EVENT_BUBBLE;
     }
 
