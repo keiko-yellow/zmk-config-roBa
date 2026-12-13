@@ -356,7 +356,7 @@
             bindings = <
 &kp Q             &kp L           &kp U        &kp COMMA    &kp DOT                                                             &kp F                        &kp W  &kp R  &kp Y  &kp P
 &ctrl_mt LCTRL E  &mt LEFT_ALT I  &kp A        &kp O        &kp MINUS               &kp PRINTSCREEN          &kp F15            &kp K                        &kp T  &kp N  &kp S  &ctrl_mt RCTRL H
-&mt LEFT_WIN Z    &kp X           &kp C        &kp V        &kp LEFT_BRACKET        &ctrl_f2                   &tog FIXED_MOUSE   &kp G                        &kp D  &kp M  &kp J  &mt LEFT_WIN B
+&lt BLUETOOTH Z    &kp X           &kp C        &kp V        &kp LEFT_BRACKET        &ctrl_f2                   &tog FIXED_MOUSE   &kp G                        &kp D  &kp M  &kp J  &mt LEFT_WIN B
 &kp PRINTSCREEN   &kp LS(HOME)    &kp LS(END)  &lt NUM TAB  &shift_mt LSHIFT SPACE  &lt FUNCTION ESCAPE      &lt NUM BACKSPACE  &shift_mt RIGHT_SHIFT ENTER                       &lt BLUETOOTH GRAVE
             >;
 
